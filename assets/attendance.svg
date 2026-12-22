@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 411 232" width="822" height="464" role="img" aria-label="A classroom seen from above, with the area where attendance is allowed">
+<clipPath id="r"><rect width="411" height="232" rx="6"/></clipPath>
+<g clip-path="url(#r)">
+<rect width="411" height="232" fill="#2f45c5"></rect>
+<circle cx="205" cy="116" r="150" fill="#3d55dd"></circle>
+<circle cx="205" cy="116" r="102" fill="#5a72f2" stroke="#ffffff" stroke-width="2" stroke-dasharray="7 7"></circle>
+<rect x="165" y="42" width="80" height="8" rx="2" fill="#ffffff"></rect>
+<g fill="#ffffff"><circle cx="145" cy="82" r="8"></circle><circle cx="175" cy="82" r="8"></circle><circle cx="205" cy="82" r="8"></circle><circle cx="235" cy="82" r="8"></circle><circle cx="265" cy="82" r="8"></circle><circle cx="130" cy="114" r="8"></circle><circle cx="160" cy="114" r="8"></circle><circle cx="190" cy="114" r="8"></circle><circle cx="250" cy="114" r="8"></circle><circle cx="280" cy="114" r="8"></circle><circle cx="145" cy="146" r="8"></circle><circle cx="175" cy="146" r="8"></circle><circle cx="205" cy="146" r="8"></circle><circle cx="235" cy="146" r="8"></circle><circle cx="265" cy="146" r="8"></circle><circle cx="190" cy="178" r="8"></circle><circle cx="220" cy="178" r="8"></circle></g>
+<circle cx="220" cy="114" r="8" fill="#ffd34d"></circle>
+<g fill="none" stroke="#c3ccff" stroke-width="2.5"><circle cx="48" cy="60" r="7"></circle><circle cx="362" cy="186" r="7"></circle><circle cx="374" cy="52" r="7"></circle></g>
+</g>
+</svg>

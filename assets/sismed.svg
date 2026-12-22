@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 411 232" width="822" height="464" role="img" aria-label="An endoscope image next to a medical report">
+<clipPath id="r"><rect width="411" height="232" rx="6"/></clipPath>
+<g clip-path="url(#r)">
+<rect width="411" height="232" fill="#5fc4c8"></rect>
+<circle cx="132" cy="116" r="84" fill="#0b3a63"></circle>
+<circle cx="132" cy="116" r="70" fill="#e58f86"></circle>
+<circle cx="138" cy="112" r="54" fill="#cf6f68"></circle>
+<circle cx="144" cy="108" r="38" fill="#a84a4c"></circle>
+<circle cx="149" cy="105" r="24" fill="#6f2a33"></circle>
+<circle cx="153" cy="103" r="12" fill="#2a0d14"></circle>
+<path d="M80 100a56 56 0 0 1 24-34" fill="none" stroke="#ffe3dc" stroke-width="6" stroke-linecap="round"></path>
+<path d="M132 36v10M132 186v10M52 116h10M202 116h10" stroke="#ffffff" stroke-width="3" stroke-linecap="round"></path>
+<rect x="246" y="30" width="128" height="172" rx="4" fill="#ffffff"></rect>
+<rect x="260" y="46" width="62" height="8" fill="#0b3a63"></rect>
+<rect x="260" y="60" width="40" height="5" fill="#9fb4c4"></rect>
+<rect x="260" y="78" width="46" height="34" fill="#c9655f"></rect><rect x="314" y="78" width="46" height="34" fill="#e58f86"></rect>
+<path d="M260 126h100M260 138h100M260 150h84M260 162h94" stroke="#b8c8d4" stroke-width="5"></path>
+<path d="M322 188c8-12 12-10 12-2s8 2 12-4 6 2 14 2" fill="none" stroke="#0b3a63" stroke-width="2.5" stroke-linecap="round"></path>
+</g>
+</svg>

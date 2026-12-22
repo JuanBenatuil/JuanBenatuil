@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 411 232" width="822" height="464" role="img" aria-label="A price chart where two moving averages cross">
+<clipPath id="r"><rect width="411" height="232" rx="6"/></clipPath>
+<g clip-path="url(#r)">
+<rect width="411" height="232" fill="#f0b63f"></rect>
+<path d="M0 58h411M0 116h411M0 174h411" stroke="#d99a20" stroke-width="1"></path>
+<g stroke="#3a2500" stroke-width="2" fill="#3a2500"><path d="M36 82v52M64 98v50M92 112v56M120 128v52M148 140v50M176 128v56M204 112v54M232 92v58M260 84v48M288 62v56M316 56v44M344 36v52M372 28v46"></path>
+<rect x="30" y="92" width="12" height="30"></rect><rect x="58" y="108" width="12" height="30"></rect><rect x="86" y="124" width="12" height="32"></rect><rect x="114" y="140" width="12" height="28"></rect></g>
+<g stroke="#3a2500" stroke-width="2" fill="#fff4d6"><rect x="142" y="150" width="12" height="26"></rect><rect x="170" y="138" width="12" height="30"></rect><rect x="198" y="122" width="12" height="32"></rect><rect x="226" y="104" width="12" height="32"></rect><rect x="254" y="94" width="12" height="26"></rect><rect x="282" y="74" width="12" height="30"></rect><rect x="310" y="64" width="12" height="24"></rect><rect x="338" y="46" width="12" height="28"></rect><rect x="366" y="36" width="12" height="26"></rect></g>
+<path d="M0 92C70 104 120 158 160 164S250 118 300 90s80-42 111-54" fill="none" stroke="#b3261e" stroke-width="4"></path>
+<path d="M0 76c90 14 140 62 200 66s130-26 211-62" fill="none" stroke="#1d4f91" stroke-width="4"></path>
+<circle cx="216" cy="142" r="10" fill="#ffffff" stroke="#3a2500" stroke-width="3"></circle>
+<path d="M216 158v22" stroke="#3a2500" stroke-width="3"></path><rect x="190" y="180" width="52" height="26" rx="3" fill="#3a2500"></rect><text x="216" y="198" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff" font-family="Segoe UI, Arial, sans-serif">Buy</text>
+</g>
+</svg>
